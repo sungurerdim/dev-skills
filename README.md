@@ -1,5 +1,11 @@
 # dev-skills
 
+> **Archived in December 2026. This project is no longer maintained.**
+>
+> dev-skills was written to cover weaknesses of earlier AI coding models: careless commits, shallow reviews, skipped checks. Current models do most of that well without being told, so detailed skill instructions add little. Version 3.0.0 had already cut the set from 32 skills to 4 for this reason.
+>
+> What still earns its place is mechanical enforcement, a check the machine runs, and not more prose for the model. The code stays here under the MIT license for anyone who wants to read or reuse it.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-4-blue)]()
 
